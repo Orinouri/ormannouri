@@ -1,0 +1,153 @@
+
+.lagacy {
+    width: 100%;
+}
+
+.lagacy-parent {
+    width: 100%;
+    max-width:589px;
+    min-height: 700px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+    color: white;
+    background:
+        linear-gradient(160deg, #031b13 0%, #001b12 55%, #00140e 100%);
+    font-family: Arial, sans-serif;
+}
+
+/* BACKGROUND EFFECT */
+
+.lagacy-parent::before {
+    content: "";
+    position: absolute;
+    width: 150%;
+    height: 250px;
+    top: -120px;
+    left: -20%;
+    transform: rotate(24deg);
+    border-top: 2px solid rgba(255,255,255,0.04);
+    filter: blur(2px);
+}
+
+.lagacy-parent::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 200px;
+    bottom: 150px;
+    left: 0;
+    background: linear-gradient(
+        170deg,
+        transparent 45%,
+        rgba(255,255,255,0.025) 46%,
+        transparent 48%
+    );
+}
+
+/* CONTENT */
+
+.lagacy-content {
+    position: relative;
+    z-index: 2;
+    padding: 70px 17px 0;
+}
+
+/* HEADING */
+
+.lagacy-heading {
+    text-align: center;
+}
+
+.lagacy-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    line-height: 1.35;
+    font-weight: 500;
+    margin: 0;
+}
+
+/* DESCRIPTION */
+
+.lagacy-description {
+    margin-top: 45px;
+    text-align: center;
+}
+
+.lagacy-description p {
+    font-size: 14px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* CARDS */
+
+.lagacy-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 18px;
+    margin-top: 17px;
+}
+
+.lagacy-card {
+    min-height: 125px;
+    background: rgba(12, 49, 37, 0.65);
+    border-radius: 12px;
+    padding: 22px 17px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.lagacy-card h3 {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.lagacy-card p {
+    font-size: 16px;
+    line-height: 1.3;
+    margin: 0;
+}
+
+/* BUTTON */
+
+.lagacy-button {
+    display: flex;
+    justify-content: center;
+    margin-top: 42px;
+}
+
+.lagacy-button a {
+    width: 75%;
+    height: 42px;
+    border: 1px solid rgba(255,255,255,0.8);
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.lagacy-button span {
+    font-size: 21px;
+}
+
+/* FOOTER */
+
+.lagacy-footer {
+    position: absolute;
+    bottom: 35px;
+    left: 10px;
+    right: 10px;
+    z-index: 2;
+    text-align: center;
+    font-size: 9px;
+    font-weight: bold;
+}

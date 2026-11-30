@@ -1,0 +1,159 @@
+/* FULL DESKTOP STYLESHEET - Islands 2 banner (matches your current JSX)
+   No @media wrapper, add your own breakpoint around it. */
+
+/* GLOBAL - removes Vite's default width limits so 100% = full screen */
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+#root {
+    max-width: none;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.mainbanner {
+    width: 100%;
+}
+
+/* BANNER */
+
+.mainbanner-parent {
+    width: 100%;
+    min-height: 349px;
+    position: relative;
+    overflow: hidden;
+    box-sizing: border-box;
+    text-align: left;
+    font-family: Georgia, serif;
+    color: #fff;
+}
+
+/* BACKGROUND IMAGES - desktop fills the whole screen width */
+
+.mobile-bg-land {
+    display: none;
+}
+
+.desktop-bg-land {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: center;
+    z-index: 1;
+}
+
+/* CONTENT - centered 875px column, text on the left */
+
+.mainbanner-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 875px;
+    margin: 0 auto;
+    padding: 38px 0 0;
+    box-sizing: border-box;
+}
+
+/* LOGO - "DAMAC" centered above "ISLANDS 2", block hugs the left edge */
+
+.islands-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: fit-content;
+}
+
+.damac-text {
+    font-size: 10px;
+    font-weight: bold;
+    font-style: italic;
+    letter-spacing: 1px;
+    line-height: 1.2;
+}
+
+.islands-logo h1 {
+    font-size: 32px;
+    font-weight: 300;
+    letter-spacing: 3px;
+    line-height: 1;
+    margin: 2px 0 0;
+}
+
+/* HEADING */
+
+.mainbanner-heading {
+    max-width: none;
+    margin-top: 18px;
+}
+
+.mainbanner-heading h2 {
+    font-size: 23px;
+    font-weight: normal;
+    line-height: 1.2;
+    letter-spacing: 0;
+    margin: 0 0 15px;
+}
+
+.mainbanner-heading h2 strong,
+.mainbanner-heading h2 b,
+.mainbanner-heading h2 span {
+    font-weight: bold;
+}
+
+.mainbanner-heading p {
+    max-width: 300px;
+    font-size: 14.5px;
+    line-height: 1.4;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+/* PAYMENT LINE - the <br /> is hidden so it stays on one line */
+
+.islands-payment {
+    margin-top: 14px;
+    font-size: 14.5px;
+    font-weight: normal;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+.islands-payment br {
+    display: none;
+}
+
+/* BUTTON - left aligned */
+
+.mainbanner-buttons {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 11px;
+}
+
+.callback-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 228px;
+    height: 32px;
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 30px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 10.5px;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+}

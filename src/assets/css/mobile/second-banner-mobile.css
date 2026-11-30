@@ -1,0 +1,108 @@
+
+.mainbanner {
+    width: 100%;
+}
+
+.mainbanner-parent {
+    width: 100%;
+    max-width: 589px;
+    min-height: 860px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+    color: white;
+    text-align: center;
+    font-family: Georgia, serif;
+}
+
+.mobile-bg-land {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+.desktop-bg-land{
+    display: none;
+}
+
+/* CONTENT */
+
+.mainbanner-content {
+    position: relative;
+    z-index: 2;
+    padding: 45px 30px 0;
+}
+
+/* LOGO */
+
+.islands-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.damac-text {
+    font-size: 13px;
+    font-weight: bold;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+.islands-logo h1 {
+    font-size: 37px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    margin: 3px 0 0;
+}
+
+/* HEADING */
+
+.mainbanner-heading {
+    margin-top: 22px;
+}
+
+.mainbanner-heading h2 {
+    font-size: 19px;
+    margin: 0 0 17px;
+    font-weight: bold;
+}
+
+.mainbanner-heading p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* PAYMENT */
+
+.islands-payment {
+    margin-top: 23px;
+    font-size: 16px;
+    line-height: 1.4;
+    font-weight: bold;
+}
+
+/* BUTTON */
+
+.mainbanner-buttons {
+    margin-top: 28px;
+    display: flex;
+    justify-content: center;
+}
+
+.callback-btn {
+    width: 85%;
+    height: 43px;
+    border: 1px solid rgba(255,255,255,0.8);
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* FOOTER */

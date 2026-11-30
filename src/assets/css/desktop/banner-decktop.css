@@ -1,0 +1,248 @@
+/* FULL DESKTOP STYLESHEET - Lilac banner
+   Standalone: contains every rule the desktop layout needs.
+   No @media wrapper, add your own breakpoint around it. */
+
+/* GLOBAL - removes Vite's default width limits */
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+#root {
+    max-width: none;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.mainbanner {
+    width: 100%;
+}
+
+/* BANNER */
+
+.mainbanner-parent {
+    width: 100%;
+    min-height: 670px;
+    position: relative;
+    overflow: hidden;
+    box-sizing: border-box;
+    text-align: left;
+    font-family: Georgia, serif;
+    color: #fff;
+}
+
+/* background images: desktop shows, mobile hides */
+.mobile-bg {
+    display: none;
+}
+
+.desktop-bg{
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: center;
+    z-index: 1;
+}
+
+/* CONTENT - centered 875px column, text on the left */
+
+.mainbanner-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 875px;
+    margin: 0 auto;
+    padding: 44px 0 0;
+    box-sizing: border-box;
+}
+
+/* LOGOS - pinned to the top right of the column */
+
+.mainbanner-child-top {
+    position: absolute;
+    top: 38px;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 26px;
+    height: 48px;
+}
+
+.damac-logo {
+    display: flex;
+    align-items: center;
+    width: 110px;
+    height: 38px;
+    margin-top: 0;
+    padding-right: 26px;
+    border-right: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.lilac-logo {
+    width: 105px;
+}
+
+.damac-logo svg,
+.lilac-logo svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+}
+
+/* HEADING */
+
+.mainbanner-heading {
+    margin-top: 0;
+    max-width: 390px;
+}
+
+.mainbanner-heading h2 {
+    font-size: 19px;
+    font-weight: bold;
+    line-height: 1.25;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+    margin: 0 0 10px;
+}
+
+.mainbanner-heading p {
+    font-size: 14.5px;
+    line-height: 1.45;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+/* PAYMENT BOX - 3 columns in one row.
+   Your JSX order is 50/50, USD 510, 100% DLD, but the design shows
+   100% DLD, USD 510, 50/50, so "order" flips them without touching JSX. */
+
+.payment-box {
+    width: 100%;
+    max-width: 390px;
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr 1fr;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 12px;
+    overflow: hidden;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.payment-bottom {
+    order: 1;
+    grid-column: auto;
+    border-top: 0;
+    border-right: 1px solid rgba(255, 255, 255, 0.7);
+    padding: 11px 4px;
+    font-size: 9.5px;
+    font-weight: normal;
+    text-transform: uppercase;
+}
+
+.payment-item {
+    padding: 11px 4px;
+}
+
+.payment-item:nth-child(2) {
+    order: 2;
+    border-right: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+.payment-item:first-child {
+    order: 3;
+    border-right: 0;
+}
+
+.payment-item h3,
+.payment-bottom h3 {
+    font-size: 12px;
+    font-weight: bold;
+    margin: 0 0 5px;
+}
+
+.payment-item p,
+.payment-bottom p {
+    font-size: 9.5px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+/* BUTTONS - side by side, left aligned */
+
+.mainbanner-buttons {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 15px;
+    margin-top: 22px;
+}
+
+.mainbanner-buttons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: auto;
+    height: 31px;
+    padding: 0;
+    border-radius: 30px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.brochure-btn {
+    width: auto;
+    background-color: #fff;
+    padding: 40px;
+    color: #222;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+  
+}
+
+/* round grey download icon, if you use an svg or img inside the button */
+.brochure-btn svg,
+.brochure-btn img {
+    width: 20px;
+    height: 20px;
+    padding: 4px;
+    border-radius: 50%;
+    background: #dcdcdc;
+    box-sizing: border-box;
+}
+
+.enquire-btn {
+    width: auto;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    color: #fff;
+    padding: 10px;
+    font-family: Georgia, serif;
+    font-size: 12px;
+}
+
+/* FOOTER - small note, aligned with the left edge of the column */
+
+.banner-footer {
+    position: absolute;
+    z-index: 2;
+    bottom: 48px;
+    left: calc(50% - 437px);
+    right: auto;
+    width: 285px;
+    text-align: left;
+    font-size: 9px;
+    font-weight: normal;
+    line-height: 1.3;
+}
